@@ -1,0 +1,7 @@
+/* The university/department signature stays clear of the interactive canvas. */
+.landing-root .institution-signature{position:absolute;right:5vw;bottom:28px;z-index:6;pointer-events:none}
+.institution-art{display:block;position:relative;overflow:hidden;width:clamp(230px,25vw,340px);aspect-ratio:3204/246}
+.institution-art img{position:absolute;display:block;width:109.4881%;height:auto;max-width:none;left:-4.8377%;top:-456.0976%}
+@media(max-width:1100px){.landing-root .institution-signature{right:auto;left:50%;bottom:23px;transform:translateX(-50%)}.institution-art{width:clamp(245px,36vw,340px)}.landing-root .home-page .hero-bottom{bottom:66px!important}.landing-root .home-page .hero-coordinate{display:none}.landing-root .home-page .hero{padding-bottom:125px}}
+@media(max-width:600px){.landing-root .institution-signature{bottom:22px}.institution-art{width:min(78vw,320px)}.landing-root .home-page .hero-bottom{bottom:62px!important}.landing-root .home-page .hero{padding-bottom:118px}}
+@media(max-height:460px) and (orientation:landscape){.landing-root .institution-signature{left:auto;right:4vw;bottom:14px;transform:none}.institution-art{width:210px}.landing-root .home-page .hero{padding-bottom:52px}.landing-root .home-page .hero-bottom{display:none}}
