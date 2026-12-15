@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263a30">
+  <meta name="description" content="台南應用科技大學多媒體動畫系 116 級畢展《浮島之間》海報展廳。">
+  <title>海報展廳｜浮島之間</title>
+  <link rel="icon" href="assets/fudao-icon.png">
+  <link rel="stylesheet" href="works.css">
+  <link rel="stylesheet" href="works-gallery.css?v=poster-hall">
+  <link rel="stylesheet" href="posters.css">
+  <script src="works-data.js?v=poster-gallery" defer></script>
+  <script src="works-theater.js" defer></script>
+  <script src="posters.js" defer></script>
+</head>
+<body class="works-page poster-hall">
+  <a class="skip" href="#poster-grid">跳至海報</a>
+  <header class="hall-header">
+    <a class="hall-brand" href="index.html" aria-label="浮島之間首頁">
+      <img src="assets/logo%20s.png?v=20261028" alt="浮島之間" width="1513" height="638">
+    </a>
+    <a class="hall-back" href="works.html"><span aria-hidden="true">←</span> 回到作品展覽</a>
+  </header>
+  <div class="hall-layout">
+    <aside class="hall-filters">
+      <nav id="hall-categories" aria-label="海報類別"></nav>
+    </aside>
+    <main class="hall-content" aria-labelledby="hall-title">
+      <div class="hall-heading">
+        <h1 id="hall-title">海報展廳</h1>
+        <p id="hall-count"></p>
+      </div>
+      <div id="poster-grid" class="hall-grid" tabindex="-1"></div>
+      <noscript><p>請開啟 JavaScript，瀏覽海報與放映室。</p></noscript>
+    </main>
+  </div>
+</body>
+</html>

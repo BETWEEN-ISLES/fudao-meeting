@@ -1,0 +1,22 @@
+/* Scene art under the original Mosaic Lens and pointer-driven island layer. */
+.landing-root .home-page {
+  background: #FFF9E5 url("media/island-sky.webp") 60% 48% / cover no-repeat;
+}
+.landing-root .home-page .sky-glow {
+  background: radial-gradient(ellipse at 50% 46%, #FFF9E5 1%, #FFF9E5D9 26%, #FFF9E559 55%, transparent 78%),
+    linear-gradient(0deg, #ECECC385, transparent 28%, transparent 75%, #FFF9E59C);
+}
+.landing-root .landing-art-reveal {
+  position: absolute;
+  inset: -3%;
+  width: 106%;
+  height: 106%;
+  object-fit: cover;
+  object-position: 60% 48%;
+}
+@media (max-width: 600px) {
+  .landing-root .home-page .sky-glow {
+    background: radial-gradient(ellipse at 50% 48%, #FFF9E5 4%, #FFF9E5D9 34%, #FFF9E542 70%, transparent 94%),
+      linear-gradient(0deg, #ECECC38A, transparent 30%);
+  }
+}

@@ -22,11 +22,31 @@ window.EXHIBITION_WORKS = window.EXHIBITION_CATEGORIES.flatMap(category =>
     description: '本組作品介紹將於資料確認後公開。',
     concept: '', members: [], production: '',
     poster: '',
-    trailer: ''
+    trailer: '',
+    character: '', characterName: ''
   }))
 );
 // Replace individual fields by stable group ID when the material is ready:
 // Object.assign(window.EXHIBITION_WORKS.find(work => work.id === '2d-01'), {
 //   title: '真實作品名稱', description: '真實作品介紹',
-//   poster: 'media/2d-01-poster.jpg', trailer: 'media/2d-01-trailer.mp4'
+//   poster: 'media/2d-01-poster.jpg', trailer: 'media/2d-01-trailer.mp4',
+//   character: 'media/2d-01-character.webp', characterName: '角色名稱'
 // });
+
+// 形象組影片使用同一個放映室，作品分類與 32 組計數沿用既有資料。
+window.EXHIBITION_STORYBOARD = {
+  id: 'identity-storyboard',
+  category: 'identity',
+  categoryLabel: '116 級形象組',
+  title: '浮島之間',
+  group: '116 級形象組',
+  description: '查看《浮島之間》畢展形象海報，並欣賞形象動畫的最新動態分鏡。',
+  concept: '以浮島、雲海與飛行作為 116 級畢展形象動畫的世界觀。',
+  members: ['116 級形象組'],
+  production: '形象動畫｜動態分鏡｜約 90 秒',
+  poster: 'media/identity-poster.png',
+  posterAlt: '《浮島之間》116 級畢業成果展海報，洛洛、伊夏與伊恩飛過浮島線稿。',
+  videoPoster: 'media/between-isles-poster.webp',
+  character: 'media/character-lolo.png', characterName: '洛洛',
+  trailer: 'media/between-isles-storyboard.mp4'
+};
