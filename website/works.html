@@ -7,9 +7,10 @@
   <meta name="description" content="浮島之間，多媒體動畫系 32 組作品展。探索影像、動畫與互動創作。">
   <title>作品展覽｜浮島之間</title>
   <link rel="stylesheet" href="works.css?v=count-fix-2">
-  <script src="works-data.js" defer></script>
+  <script src="works-data.js?v=poster-gallery" defer></script>
   <script src="island-counter.js?v=immediate-3" defer></script>
-  <script src="works.js?v=count-fix-2" defer></script>
+  <script src="works-theater.js" defer></script>
+  <script src="works.js?v=poster-hall" defer></script>
   <link rel="stylesheet" href="forest-theme.css?v=sticky-nav-20261016">
   <link rel="icon" type="image/png" href="assets/fudao-icon.png?v=1">
   <link rel="stylesheet" href="works-cursor.css?v=2">
@@ -17,7 +18,8 @@
   <link rel="stylesheet" href="brand-logo.css?v=20261028">
 <link rel="stylesheet" href="preview-design.css">
 <script src="preview-experience.js" defer></script>
-<link rel="stylesheet" href="single-screen.css"></head>
+<link rel="stylesheet" href="single-screen.css">  <link rel="stylesheet" href="works-gallery.css?v=poster-hall">
+</head>
 <body class="works-page">
   <a class="skip" href="#collection">前往作品列表</a>
   <header class="inner-navigation"><a class="brand" href="index.html"><span class="site-logo"><img src="assets/logo%20s.png?v=20261028" alt="浮島之間 BETWEEN ISLANDS" width="1513" height="638"></span></a><nav aria-label="主要導覽"><a href="works.html" aria-current="page">作品展覽</a><a href="exhibitions.html">展覽資訊</a><a href="games.html">島嶼遊戲</a><a href="about.html">關於浮島</a><a href="index.html">回到首頁 ↗</a></nav></header>
@@ -28,20 +30,30 @@
     </section>
     <section id="journey-arrival" class="journey-arrival" hidden aria-live="polite"></section><section class="collection" id="collection" aria-label="作品展覽">
       <div class="filter-heading"><p class="eyebrow">EXPLORE THE ISLANDS</p><p id="result-count" role="status" aria-live="polite"></p></div>
+      <div class="gallery-actions">
+        <a class="featured-film" href="posters.html">進入海報展廳 <span aria-hidden="true">↗</span></a>
+        <a class="featured-film" id="open-storyboard" href="posters.html?category=identity">形象組海報與分鏡 <span aria-hidden="true">↗</span></a>
+      </div>
       <div id="filters" class="filters" role="group" aria-label="篩選作品類別"></div>
-      <div id="work-sections"></div>
+      <div id="work-sections" tabindex="-1"></div>
       <noscript><p>請開啟 JavaScript，瀏覽 32 組作品及放映室。</p></noscript>
     </section>
   </main>
+  <div class="category-dock" id="category-dock">
+    <div class="category-touch-edge" id="category-touch-edge" aria-hidden="true"></div>
+    <button type="button" id="category-toggle" class="category-toggle" aria-expanded="false" aria-controls="category-panel">
+      <span class="category-icon" aria-hidden="true">‹</span> 作品類別
+    </button>
+    <nav class="category-panel" id="category-panel" aria-label="側邊作品類別" hidden>
+      <div class="category-panel-heading">
+        <h2>作品類別</h2>
+        <button type="button" id="close-categories" aria-label="關閉作品類別">×</button>
+      </div>
+      <div id="category-options" role="group" aria-label="依類別查看海報"></div>
+    </nav>
+  </div>
   <footer><a href="index.html">浮島之間 / BETWEEN ISLANDS</a><a href="#page-title">回到頂端 ↑</a></footer>
-  <dialog id="theater" aria-labelledby="theater-title" aria-describedby="theater-description">
-    <div class="theater-shell"><header class="theater-header"><span>BETWEEN ISLANDS / 放映室</span><button type="button" id="close-theater" autofocus aria-label="關閉放映室">關閉 <span aria-hidden="true">×</span></button></header>
-      <div class="screen" id="screen"><video id="theater-video" controls playsinline preload="metadata" hidden></video><div id="media-placeholder" class="media-placeholder"><span class="screen-symbol" aria-hidden="true">▷</span><p id="media-message">預告片準備中</p><span>作品影像將在此放映</span></div></div>
-      <p id="media-error" role="status" hidden>影片暫時無法播放，請稍後再試。</p>
-      <div class="theater-info"><div><p id="theater-category" class="eyebrow"></p><h2 id="theater-title"></h2><p id="theater-group"></p></div><div><p id="theater-description"></p><div class="creator-story"><h3>創作理念</h3><p id="work-concept"></p><h3>製作成員</h3><p id="work-members"></p><p id="work-production"></p></div></div></div>
-      <p class="theater-hint">按 Esc 或點擊關閉，返回作品展覽</p>
-    </div>
-  </dialog>
+
 
 </body>
 </html>
